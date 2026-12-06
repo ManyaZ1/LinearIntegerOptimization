@@ -1,6 +1,8 @@
 # ECE_GK806 course: Linear and Integer Optimization
 
 course project and exercise sets
+## Porject
+Satellite Time Scheduling using python library pulp (constraints, solver, sensitivity analysis)
 
 Virtual enviroment για το project (optional):
 ```
