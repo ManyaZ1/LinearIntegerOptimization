@@ -1,10 +1,10 @@
 # ECE_GK806 course: Linear and Integer Optimization
 
 course project and exercise sets
-## Porject
+## Project
 Satellite Time Scheduling using python library pulp (constraints, solver, sensitivity analysis)
 
-Virtual enviroment για το project (optional):
+Project virtual enviroment  (optional):
 ```
 conda create -n milp python=3.10
 ```
